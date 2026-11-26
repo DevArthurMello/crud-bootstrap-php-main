@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/functions.php'; add(); $editing=false; include HEADER_TEMPLATE; include __DIR__.'/form.php'; include FOOTER_TEMPLATE; ?>
